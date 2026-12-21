@@ -47,7 +47,7 @@ Official English product manuals for JKBMS battery management systems and access
 | JK-B1A8S-10PS User Operation Manual | [jk-b1a8s-10ps-user-operation-manual-v1-en.pdf](manuals/jk-b1a8s-10ps-user-operation-manual-v1-en.pdf) | 12 |
 | BD4A24S-6P, BD4A20S-6P, BD4A24S-8P, BD4A20S-8P User Operation Manual | [jk-bd4a24s-bd4a20s-6p-8p-user-operation-manual-v1-en.pdf](manuals/jk-bd4a24s-bd4a20s-6p-8p-user-operation-manual-v1-en.pdf) | 15 |
 | JK-BD6A8S-10P (incl. 10PC/R/H/PHC/PHR/PHCR) User Operation Manual | [jk-bd6a8s-10p-user-operation-manual-v1-en.pdf](manuals/jk-bd6a8s-10p-user-operation-manual-v1-en.pdf) | 15 |
-| JK-BLMK-5A Parallel Module User Operation Manual | [jk-blmk-5a-parallel-module-user-operation-manual-v1-en.pdf](manuals/jk-blmk-5a-parallel-module-user-operation-manual-v1-en.pdf) | 8 |
+| JK-BLMK-5A Parallel Module User Operation Manual | [jk-blmk-5a-parallel-module-user-manual-v1-en.pdf](manuals/jk-blmk-5a-parallel-module-user-manual-v1-en.pdf) | 8 |
 | PB Series Dry Contact Function Guide | [jk-pb-series-dry-contact-function-guide-v1-en.pdf](manuals/jk-pb-series-dry-contact-function-guide-v1-en.pdf) | 5 |
 | Heating Function Guide | [jk-heating-function-guide-v1-en.pdf](manuals/jk-heating-function-guide-v1-en.pdf) | 5 |
 | PB Inverter Support List | [jk-pb-inverter-support-list-v1-en.pdf](manuals/jk-pb-inverter-support-list-v1-en.pdf) | 6 |
